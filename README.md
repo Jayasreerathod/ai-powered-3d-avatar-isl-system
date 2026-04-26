@@ -93,49 +93,51 @@ The system supports **English, Hindi, and Telugu**, and is designed as a user-fr
 ## 📂 Project Structure
 
 ```bash
-AI-Powered-3D-Avatar-ISL-System/
+majorproj/
 │
 ├── integration/
+│   ├── __init__.py
 │   └── isl_system.py
 │
 ├── sign_to_text/
+│   ├── __init__.py
 │   └── mediapipe_recognition.py
 │
 ├── text_to_sign/
+│   ├── __init__.py
+│   ├── avatar_index.py
+│   ├── play_avatar.py
 │   ├── speech_to_text.py
-│   └── play_avatar.py
+│   ├── translator.py
+│   └── word_mapper.py
 │
-├── assets/
-│   ├── screenshots/
-│   ├── videos/
-│   └── sample_outputs/
+├── utils/
+│   ├── __init__.py
+│   └── labels.py
 │
-├── dataset/
-│   ├── sign_videos/
-│   └── README.md
-│
-├── docs/
-│   ├── Project_Report.pdf
-│   ├── Conference_Paper.pdf
-│   └── PPT.pdf
-│
+├── datasets/
+├── app.py
 ├── requirements.txt
 ├── README.md
-├── .gitignore
-└── LICENSE
+└── .gitignore
+
+```
 
 ## 🚀 How to Run the Project
 
-1. Clone the repository:
+### 1. Clone the repository:
 
 ```bash
 git clone https://github.com/Jayasreerathod/ai-powered-3d-avatar-isl-system.git
 cd ai-powered-3d-avatar-isl-system
+```
 
-2. Insatll dependencies:
-
+### 2. Instatll dependencies:
+```bash
 pip install -r requirements.txt
+```
 
-3. Run the application:
-
+### 3. Run the application:
+```bash
 streamlit run integration/isl_system.py
+```
