@@ -1,0 +1,7 @@
+opencv-python==4.9.0.80
+mediapipe==0.10.9
+numpy==1.26.4
+SpeechRecognition==3.10.0
+pyaudio==0.2.13
+deep-translator==1.11.4
+streamlit==1.37.1
